@@ -1,0 +1,27 @@
+{
+  "projectName": "tokenpilot",
+  "description": "A token manager",
+  "importantDocs": [
+    ".vibeforge/docs/AGENT.md",
+    ".vibeforge/docs/PRD.md",
+    ".vibeforge/docs/RULES.txt",
+    ".vibeforge/docs/TRD.md"
+  ],
+  "ignore": [
+    "node_modules",
+    "dist",
+    "public"
+  ],
+  "ai": {
+    "aiProvider": "",
+    "openRouterApiKey": "",
+    "openRouterModel": "",
+    "openRouterFallbackModel": "",
+    "openAiApiKey": "",
+    "openAiModel": "",
+    "localModelUrl": "",
+    "localModelName": "",
+    "openRouterHttpReferer": "",
+    "openRouterXTitle": ""
+  }
+}
