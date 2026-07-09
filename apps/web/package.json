@@ -1,7 +1,12 @@
 {
   "name": "@tokenpilot/web",
   "version": "0.1.0",
-  "private": true,
+  "private": false,
+  "license": "MIT",
+  "files": [".next", "app", "next-env.d.ts", "next.config.js", "package.json", "README.md"],
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -9,6 +14,10 @@
     "clean": "rm -rf .next"
   },
   "dependencies": {
+    "@tokenpilot/config": "workspace:*",
+    "@tokenpilot/core": "workspace:*",
+    "@tokenpilot/memory": "workspace:*",
+    "@tokenpilot/providers": "workspace:*",
     "next": "^14.2.0",
     "react": "^18.3.0",
     "react-dom": "^18.3.0"

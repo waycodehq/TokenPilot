@@ -6,16 +6,26 @@ settings:
 
 importers:
 
-  .: {}
+  .:
+    devDependencies:
+      '@types/node':
+        specifier: ^20.14.0
+        version: 20.19.43
 
   apps/api:
     dependencies:
+      '@tokenpilot/config':
+        specifier: workspace:*
+        version: link:../../packages/config
       '@tokenpilot/core':
         specifier: workspace:*
         version: link:../../packages/core
       '@tokenpilot/memory':
         specifier: workspace:*
         version: link:../../packages/memory
+      '@tokenpilot/providers':
+        specifier: workspace:*
+        version: link:../../packages/providers
       hono:
         specifier: ^4.6.0
         version: 4.12.27
@@ -32,6 +42,9 @@ importers:
 
   apps/cli:
     dependencies:
+      '@tokenpilot/api':
+        specifier: workspace:*
+        version: link:../api
       '@tokenpilot/config':
         specifier: workspace:*
         version: link:../../packages/config
@@ -41,6 +54,12 @@ importers:
       '@tokenpilot/memory':
         specifier: workspace:*
         version: link:../../packages/memory
+      '@tokenpilot/providers':
+        specifier: workspace:*
+        version: link:../../packages/providers
+      '@tokenpilot/web':
+        specifier: workspace:*
+        version: link:../web
       commander:
         specifier: ^12.1.0
         version: 12.1.0
@@ -82,6 +101,18 @@ importers:
 
   apps/web:
     dependencies:
+      '@tokenpilot/config':
+        specifier: workspace:*
+        version: link:../../packages/config
+      '@tokenpilot/core':
+        specifier: workspace:*
+        version: link:../../packages/core
+      '@tokenpilot/memory':
+        specifier: workspace:*
+        version: link:../../packages/memory
+      '@tokenpilot/providers':
+        specifier: workspace:*
+        version: link:../../packages/providers
       next:
         specifier: ^14.2.0
         version: 14.2.35(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -114,6 +145,9 @@ importers:
         specifier: ^3.23.8
         version: 3.25.76
     devDependencies:
+      '@types/node':
+        specifier: ^20.14.0
+        version: 20.19.43
       typescript:
         specifier: ^5.5.0
         version: 5.9.3
@@ -124,6 +158,9 @@ importers:
         specifier: ^3.23.8
         version: 3.25.76
     devDependencies:
+      '@types/node':
+        specifier: ^20.14.0
+        version: 20.19.43
       typescript:
         specifier: ^5.5.0
         version: 5.9.3
@@ -134,6 +171,9 @@ importers:
         specifier: workspace:*
         version: link:../core
     devDependencies:
+      '@types/node':
+        specifier: ^20.14.0
+        version: 20.19.43
       typescript:
         specifier: ^5.5.0
         version: 5.9.3
@@ -144,6 +184,9 @@ importers:
         specifier: workspace:*
         version: link:../core
     devDependencies:
+      '@types/node':
+        specifier: ^20.14.0
+        version: 20.19.43
       typescript:
         specifier: ^5.5.0
         version: 5.9.3

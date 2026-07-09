@@ -5,6 +5,6 @@ dist
 coverage
 .env
 *.log
-.tokenpilot/runs/*
+.tokenpilot/
 .vibeforge/
 .vibeforge

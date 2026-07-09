@@ -1,16 +1,32 @@
 {
   "name": "@tokenpilot/api",
   "version": "0.1.0",
-  "private": true,
+  "private": false,
+  "license": "MIT",
   "main": "dist/server.js",
+  "types": "dist/server.d.ts",
+  "files": [
+    "dist/server.js",
+    "dist/server.d.ts",
+    "dist/server.js.map",
+    "dist/server.d.ts.map",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "build": "tsc",
     "dev": "tsc --watch",
+    "start": "node dist/server.js",
+    "test": "pnpm build && node --test \"dist/**/*.test.js\"",
     "clean": "rm -rf dist"
   },
   "dependencies": {
+    "@tokenpilot/config": "workspace:*",
     "@tokenpilot/core": "workspace:*",
     "@tokenpilot/memory": "workspace:*",
+    "@tokenpilot/providers": "workspace:*",
     "hono": "^4.6.0",
     "pino": "^9.4.0"
   },

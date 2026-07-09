@@ -1,13 +1,28 @@
 {
   "name": "@tokenpilot/mcp",
   "version": "0.1.0",
-  "private": true,
+  "private": false,
+  "license": "MIT",
   "type": "module",
   "main": "dist/server.js",
   "types": "dist/server.d.ts",
+  "files": [
+    "dist/server.js",
+    "dist/server.d.ts",
+    "dist/server.js.map",
+    "dist/server.d.ts.map",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "bin": {
+    "tokenpilot-mcp": "dist/server.js"
+  },
   "scripts": {
     "build": "tsc",
     "dev": "tsc --watch",
+    "test": "pnpm build && node --test \"dist/**/*.test.js\"",
     "clean": "rm -rf dist"
   },
   "dependencies": {
