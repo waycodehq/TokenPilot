@@ -1,7 +1,7 @@
 import { Command } from "commander"
-import { answerProjectQuestion, scanRepo } from "@tokenpilot/core"
-import { currentProjectRoot, initConfig, loadConfig } from "@tokenpilot/config"
-import { LocalJsonMemory, memoryPath, RunStore, runsPath } from "@tokenpilot/memory"
+import { answerProjectQuestion, scanRepo } from "@waycode/tokenpilot-core"
+import { currentProjectRoot, initConfig, loadConfig } from "@waycode/tokenpilot-config"
+import { LocalJsonMemory, memoryPath, RunStore, runsPath } from "@waycode/tokenpilot-memory"
 import { buildRunReport } from "../reports"
 import { divider, printKV, printRoute, printSection } from "../ui"
 

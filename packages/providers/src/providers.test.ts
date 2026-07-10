@@ -1,6 +1,6 @@
 import assert from "node:assert/strict"
 import { test } from "node:test"
-import type { TokenPilotConfig } from "@tokenpilot/core"
+import type { TokenPilotConfig } from "@waycode/tokenpilot-core"
 import { callProvider, listProviderStatus, testProvider } from "./index"
 
 function testConfig(): TokenPilotConfig {

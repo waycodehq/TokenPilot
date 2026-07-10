@@ -1,7 +1,7 @@
 import { createServer, type IncomingMessage } from "node:http"
 import { Readable } from "node:stream"
 import { Hono } from "hono"
-import { envNumber } from "@tokenpilot/config"
+import { envNumber } from "@waycode/tokenpilot-config"
 import { registerRoutes } from "./routes/routes"
 
 export const app = new Hono()

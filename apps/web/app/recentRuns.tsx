@@ -1,4 +1,4 @@
-import type { RunReport } from "@tokenpilot/core"
+import type { RunReport } from "@waycode/tokenpilot-core"
 import { RouteChips } from "./overviewSections"
 
 export function RecentRuns({ runs }: { runs: RunReport[] }) {

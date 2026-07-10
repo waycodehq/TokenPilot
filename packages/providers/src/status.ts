@@ -1,4 +1,4 @@
-import type { ModelProvider, ModelProviderConfig, TokenPilotConfig } from "@tokenpilot/core"
+import type { ModelProvider, ModelProviderConfig, TokenPilotConfig } from "@waycode/tokenpilot-core"
 import type { ProviderStatus } from "./types"
 
 export function getProviderConfig(config: TokenPilotConfig, provider: ModelProvider): ModelProviderConfig {

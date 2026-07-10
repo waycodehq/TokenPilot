@@ -2,7 +2,7 @@ import { existsSync } from "node:fs"
 import { spawn, type ChildProcess } from "node:child_process"
 import { dirname, join } from "node:path"
 import { createRequire } from "node:module"
-import { envNumber } from "@tokenpilot/config"
+import { envNumber } from "@waycode/tokenpilot-config"
 
 const requireFromCli = createRequire(__filename)
 
@@ -53,12 +53,12 @@ function resolveApiEntry(projectRoot: string): string {
   const sourcePath = join(projectRoot, "apps/api/dist/server.js")
   if (existsSync(sourcePath)) return sourcePath
 
-  return join(dirname(requireFromCli.resolve("@tokenpilot/api/package.json")), "dist/server.js")
+  return join(dirname(requireFromCli.resolve("@waycode/tokenpilot-api/package.json")), "dist/server.js")
 }
 
 function resolveWebRoot(projectRoot: string): string {
   const sourcePath = join(projectRoot, "apps/web")
   if (existsSync(join(sourcePath, "package.json"))) return sourcePath
 
-  return dirname(requireFromCli.resolve("@tokenpilot/web/package.json"))
+  return dirname(requireFromCli.resolve("@waycode/tokenpilot-web/package.json"))
 }

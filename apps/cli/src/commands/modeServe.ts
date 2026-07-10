@@ -1,5 +1,5 @@
 import { Command } from "commander"
-import { currentProjectRoot, initConfig, loadConfig } from "@tokenpilot/config"
+import { currentProjectRoot, initConfig, loadConfig } from "@waycode/tokenpilot-config"
 import { startServe } from "../serve"
 import { divider, printKV, printSection } from "../ui"
 

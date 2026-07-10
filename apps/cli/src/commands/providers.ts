@@ -1,6 +1,6 @@
 import { Command } from "commander"
-import { currentProjectRoot, loadConfig } from "@tokenpilot/config"
-import { listProviderStatus, testProvider } from "@tokenpilot/providers"
+import { currentProjectRoot, loadConfig } from "@waycode/tokenpilot-config"
+import { listProviderStatus, testProvider } from "@waycode/tokenpilot-providers"
 import { divider, printProviderStatus, printSection } from "../ui"
 
 export function providersCommand() {

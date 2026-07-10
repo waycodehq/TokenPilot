@@ -1,17 +1,11 @@
 {
-  "name": "@tokenpilot/cli",
+  "name": "@waycode/tokenpilot",
   "version": "0.1.0",
   "private": false,
   "license": "MIT",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
-  "files": [
-    "dist/index.js",
-    "dist/index.d.ts",
-    "dist/index.js.map",
-    "dist/index.d.ts.map",
-    "README.md"
-  ],
+  "files": ["dist", "README.md"],
   "publishConfig": {
     "access": "public"
   },
@@ -25,12 +19,12 @@
     "clean": "rm -rf dist"
   },
   "dependencies": {
-    "@tokenpilot/api": "workspace:*",
-    "@tokenpilot/core": "workspace:*",
-    "@tokenpilot/config": "workspace:*",
-    "@tokenpilot/memory": "workspace:*",
-    "@tokenpilot/providers": "workspace:*",
-    "@tokenpilot/web": "workspace:*",
+    "@waycode/tokenpilot-api": "workspace:*",
+    "@waycode/tokenpilot-core": "workspace:*",
+    "@waycode/tokenpilot-config": "workspace:*",
+    "@waycode/tokenpilot-memory": "workspace:*",
+    "@waycode/tokenpilot-providers": "workspace:*",
+    "@waycode/tokenpilot-web": "workspace:*",
     "commander": "^12.1.0",
     "pino": "^9.4.0"
   },

@@ -1,4 +1,4 @@
-import type { ModelProviderConfig } from "@tokenpilot/core"
+import type { ModelProviderConfig } from "@waycode/tokenpilot-core"
 import type { ProviderRequest, ProviderResult } from "./types"
 import { authHeaders, extractOpenAIResponsesText, messagesFromRequest, parseJson, trimSlash } from "./http"
 

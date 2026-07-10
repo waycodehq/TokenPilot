@@ -1,8 +1,8 @@
 import { Hono, type Context } from "hono"
-import { answerProjectQuestion, prepareTask, scanRepo } from "@tokenpilot/core"
-import { currentProjectRoot, initConfig, loadConfig } from "@tokenpilot/config"
-import { createMemoryItem, LocalJsonMemory, memoryPath, RunStore, runsPath } from "@tokenpilot/memory"
-import { listProviderStatus, testProvider } from "@tokenpilot/providers"
+import { answerProjectQuestion, prepareTask, scanRepo } from "@waycode/tokenpilot-core"
+import { currentProjectRoot, initConfig, loadConfig } from "@waycode/tokenpilot-config"
+import { createMemoryItem, LocalJsonMemory, memoryPath, RunStore, runsPath } from "@waycode/tokenpilot-memory"
+import { listProviderStatus, testProvider } from "@waycode/tokenpilot-providers"
 
 export function registerRoutes(app: Hono) {
   app.get("/api/health", (c) => c.json({ status: "ok", service: "tokenpilot-api" }))

@@ -1,18 +1,12 @@
 {
-  "name": "@tokenpilot/mcp",
+  "name": "@waycode/tokenpilot-mcp",
   "version": "0.1.0",
   "private": false,
   "license": "MIT",
   "type": "module",
   "main": "dist/server.js",
   "types": "dist/server.d.ts",
-  "files": [
-    "dist/server.js",
-    "dist/server.d.ts",
-    "dist/server.js.map",
-    "dist/server.d.ts.map",
-    "README.md"
-  ],
+  "files": ["dist", "README.md"],
   "publishConfig": {
     "access": "public"
   },
@@ -26,9 +20,9 @@
     "clean": "rm -rf dist"
   },
   "dependencies": {
-    "@tokenpilot/core": "workspace:*",
-    "@tokenpilot/config": "workspace:*",
-    "@tokenpilot/memory": "workspace:*",
+    "@waycode/tokenpilot-core": "workspace:*",
+    "@waycode/tokenpilot-config": "workspace:*",
+    "@waycode/tokenpilot-memory": "workspace:*",
     "@modelcontextprotocol/sdk": "^0.5.0",
     "pino": "^9.4.0"
   },

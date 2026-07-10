@@ -1,5 +1,5 @@
-import type { ProviderStatus } from "@tokenpilot/providers"
-import type { RunReport, ScanResult, TokenPilotConfig } from "@tokenpilot/core"
+import type { ProviderStatus } from "@waycode/tokenpilot-providers"
+import type { RunReport, ScanResult, TokenPilotConfig } from "@waycode/tokenpilot-core"
 
 const ROUTE_COLORS: Record<string, string> = {
   memory_lookup: "#3b82f6",
@@ -43,7 +43,7 @@ export function Hero({ config, stack }: { config: TokenPilotConfig; stack: strin
       </div>
       <div className="card quick-card">
         <h2>Quick start</h2>
-        <div className="command">pnpm tokenpilot prepare "add rate limiting to login"</div>
+        <div className="command">tokenpilot prepare "add rate limiting to login"</div>
       </div>
     </section>
   )
@@ -87,7 +87,7 @@ export function ModeStackCards({ config, scan, answer }: { config: TokenPilotCon
         <ul className="file-list">{scan.importantFiles.slice(0, 6).map((f) => <li key={f.filePath}>{f.filePath}</li>)}</ul>
       </div>
       <div className="card">
-        <h2>Local answer demo</h2>
+        <h2>Local answer</h2>
         <p><strong>Q:</strong> What stack is used?</p>
         <p>{answer.answer}</p>
         <RouteChips route={answer.route} />

@@ -1,6 +1,6 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs"
 import { dirname, join, resolve } from "node:path"
-import type { TokenPilotConfig, TokenPilotMode } from "@tokenpilot/core"
+import type { TokenPilotConfig, TokenPilotMode } from "@waycode/tokenpilot-core"
 import { applyModeDefaults, defaultConfig, defaultProviders, modeDefaults } from "./defaults"
 import { configSchema } from "./schema"
 

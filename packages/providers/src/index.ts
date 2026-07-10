@@ -1,4 +1,4 @@
-import type { ModelProvider, ModelProviderConfig, TokenPilotConfig } from "@tokenpilot/core"
+import type { ModelProvider, ModelProviderConfig, TokenPilotConfig } from "@waycode/tokenpilot-core"
 import { callAnthropicMessages, callOllama, callOpenAIChat, callOpenAIResponses } from "./adapters"
 import { getProviderConfig, providerStatus, validateApiKeyEnvName } from "./status"
 import type { ProviderCallOptions, ProviderRequest, ProviderResult } from "./types"

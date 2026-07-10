@@ -1,7 +1,7 @@
-import { answerProjectQuestion, scanRepo, type RunReport } from "@tokenpilot/core"
-import { currentProjectRoot, initConfig, loadConfig } from "@tokenpilot/config"
-import { LocalJsonMemory, memoryPath, RunStore, runsPath } from "@tokenpilot/memory"
-import { listProviderStatus } from "@tokenpilot/providers"
+import { answerProjectQuestion, scanRepo, type RunReport } from "@waycode/tokenpilot-core"
+import { currentProjectRoot, initConfig, loadConfig } from "@waycode/tokenpilot-config"
+import { LocalJsonMemory, memoryPath, RunStore, runsPath } from "@waycode/tokenpilot-memory"
+import { listProviderStatus } from "@waycode/tokenpilot-providers"
 
 export async function getDashboardData() {
   const root = projectRoot()

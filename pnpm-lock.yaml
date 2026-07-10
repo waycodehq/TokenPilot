@@ -14,16 +14,16 @@ importers:
 
   apps/api:
     dependencies:
-      '@tokenpilot/config':
+      '@waycode/tokenpilot-config':
         specifier: workspace:*
         version: link:../../packages/config
-      '@tokenpilot/core':
+      '@waycode/tokenpilot-core':
         specifier: workspace:*
         version: link:../../packages/core
-      '@tokenpilot/memory':
+      '@waycode/tokenpilot-memory':
         specifier: workspace:*
         version: link:../../packages/memory
-      '@tokenpilot/providers':
+      '@waycode/tokenpilot-providers':
         specifier: workspace:*
         version: link:../../packages/providers
       hono:
@@ -42,22 +42,22 @@ importers:
 
   apps/cli:
     dependencies:
-      '@tokenpilot/api':
+      '@waycode/tokenpilot-api':
         specifier: workspace:*
         version: link:../api
-      '@tokenpilot/config':
+      '@waycode/tokenpilot-config':
         specifier: workspace:*
         version: link:../../packages/config
-      '@tokenpilot/core':
+      '@waycode/tokenpilot-core':
         specifier: workspace:*
         version: link:../../packages/core
-      '@tokenpilot/memory':
+      '@waycode/tokenpilot-memory':
         specifier: workspace:*
         version: link:../../packages/memory
-      '@tokenpilot/providers':
+      '@waycode/tokenpilot-providers':
         specifier: workspace:*
         version: link:../../packages/providers
-      '@tokenpilot/web':
+      '@waycode/tokenpilot-web':
         specifier: workspace:*
         version: link:../web
       commander:
@@ -79,13 +79,13 @@ importers:
       '@modelcontextprotocol/sdk':
         specifier: ^0.5.0
         version: 0.5.0
-      '@tokenpilot/config':
+      '@waycode/tokenpilot-config':
         specifier: workspace:*
         version: link:../../packages/config
-      '@tokenpilot/core':
+      '@waycode/tokenpilot-core':
         specifier: workspace:*
         version: link:../../packages/core
-      '@tokenpilot/memory':
+      '@waycode/tokenpilot-memory':
         specifier: workspace:*
         version: link:../../packages/memory
       pino:
@@ -101,16 +101,16 @@ importers:
 
   apps/web:
     dependencies:
-      '@tokenpilot/config':
+      '@waycode/tokenpilot-config':
         specifier: workspace:*
         version: link:../../packages/config
-      '@tokenpilot/core':
+      '@waycode/tokenpilot-core':
         specifier: workspace:*
         version: link:../../packages/core
-      '@tokenpilot/memory':
+      '@waycode/tokenpilot-memory':
         specifier: workspace:*
         version: link:../../packages/memory
-      '@tokenpilot/providers':
+      '@waycode/tokenpilot-providers':
         specifier: workspace:*
         version: link:../../packages/providers
       next:
@@ -138,7 +138,7 @@ importers:
 
   packages/config:
     dependencies:
-      '@tokenpilot/core':
+      '@waycode/tokenpilot-core':
         specifier: workspace:*
         version: link:../core
       zod:
@@ -167,7 +167,7 @@ importers:
 
   packages/memory:
     dependencies:
-      '@tokenpilot/core':
+      '@waycode/tokenpilot-core':
         specifier: workspace:*
         version: link:../core
     devDependencies:
@@ -180,7 +180,7 @@ importers:
 
   packages/providers:
     dependencies:
-      '@tokenpilot/core':
+      '@waycode/tokenpilot-core':
         specifier: workspace:*
         version: link:../core
     devDependencies:

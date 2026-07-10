@@ -1,6 +1,6 @@
-import { answerProjectQuestion, prepareTask, scanRepo } from "@tokenpilot/core"
-import { currentProjectRoot, loadConfig } from "@tokenpilot/config"
-import { createMemoryItem, LocalJsonMemory, memoryPath } from "@tokenpilot/memory"
+import { answerProjectQuestion, prepareTask, scanRepo } from "@waycode/tokenpilot-core"
+import { currentProjectRoot, loadConfig } from "@waycode/tokenpilot-config"
+import { createMemoryItem, LocalJsonMemory, memoryPath } from "@waycode/tokenpilot-memory"
 
 export async function callTokenPilotTool(name: string, args: Record<string, unknown> = {}) {
   const projectRoot = typeof args.projectRoot === "string" ? args.projectRoot : currentProjectRoot()

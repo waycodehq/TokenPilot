@@ -1,9 +1,9 @@
-import type { PreparedBrief, TokenPilotConfig } from "@tokenpilot/core"
+import type { PreparedBrief, TokenPilotConfig } from "@waycode/tokenpilot-core"
 import {
   callProvider,
   getProviderConfig,
   type ProviderResult,
-} from "@tokenpilot/providers"
+} from "@waycode/tokenpilot-providers"
 import { printKV } from "./ui"
 import { routeFromPlan } from "./reports"
 

@@ -1,5 +1,5 @@
 {
-  "name": "@tokenpilot/web",
+  "name": "@waycode/tokenpilot-web",
   "version": "0.1.0",
   "private": false,
   "license": "MIT",
@@ -14,10 +14,10 @@
     "clean": "rm -rf .next"
   },
   "dependencies": {
-    "@tokenpilot/config": "workspace:*",
-    "@tokenpilot/core": "workspace:*",
-    "@tokenpilot/memory": "workspace:*",
-    "@tokenpilot/providers": "workspace:*",
+    "@waycode/tokenpilot-config": "workspace:*",
+    "@waycode/tokenpilot-core": "workspace:*",
+    "@waycode/tokenpilot-memory": "workspace:*",
+    "@waycode/tokenpilot-providers": "workspace:*",
     "next": "^14.2.0",
     "react": "^18.3.0",
     "react-dom": "^18.3.0"

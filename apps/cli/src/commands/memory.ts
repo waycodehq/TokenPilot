@@ -1,6 +1,6 @@
 import { Command } from "commander"
-import { currentProjectRoot } from "@tokenpilot/config"
-import { createMemoryItem, LocalJsonMemory, memoryPath } from "@tokenpilot/memory"
+import { currentProjectRoot } from "@waycode/tokenpilot-config"
+import { createMemoryItem, LocalJsonMemory, memoryPath } from "@waycode/tokenpilot-memory"
 import { divider, printSection } from "../ui"
 
 export function memoryCommand() {

@@ -1,5 +1,5 @@
-import type { PreparedBrief } from "@tokenpilot/core"
-import type { ProviderStatus } from "@tokenpilot/providers"
+import type { PreparedBrief } from "@waycode/tokenpilot-core"
+import type { ProviderStatus } from "@waycode/tokenpilot-providers"
 
 export function printProviderStatus(status: ProviderStatus) {
   const icon = status.enabled ? (status.configured ? "*" : "-") : "-"

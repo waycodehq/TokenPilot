@@ -1,4 +1,4 @@
-import type { ModelProvider } from "@tokenpilot/core"
+import type { ModelProvider } from "@waycode/tokenpilot-core"
 
 export interface ProviderMessage {
   role: "system" | "user" | "assistant"

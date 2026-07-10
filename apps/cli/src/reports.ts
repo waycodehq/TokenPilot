@@ -1,5 +1,5 @@
-import type { ProviderResult } from "@tokenpilot/providers"
-import type { RunReport } from "@tokenpilot/core"
+import type { ProviderResult } from "@waycode/tokenpilot-providers"
+import type { RunReport } from "@waycode/tokenpilot-core"
 
 export function buildRunReport(input: {
   task: string

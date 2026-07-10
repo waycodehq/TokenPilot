@@ -1,6 +1,6 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, unlinkSync, writeFileSync } from "node:fs"
 import { dirname, join, resolve } from "node:path"
-import type { MemoryItem, MemoryType, RunReport } from "@tokenpilot/core"
+import type { MemoryItem, MemoryType, RunReport } from "@waycode/tokenpilot-core"
 
 export class LocalJsonMemory {
   constructor(private readonly filePath = join(resolve("."), ".tokenpilot", "memory.json")) {}

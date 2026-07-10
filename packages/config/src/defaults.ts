@@ -1,4 +1,4 @@
-import type { TokenPilotConfig, TokenPilotMode } from "@tokenpilot/core"
+import type { TokenPilotConfig, TokenPilotMode } from "@waycode/tokenpilot-core"
 
 const fireworksModel = "accounts/fireworks/models/glm-5p1"
 

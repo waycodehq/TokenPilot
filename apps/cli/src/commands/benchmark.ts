@@ -1,7 +1,7 @@
 import { existsSync, readFileSync } from "node:fs"
 import { Command } from "commander"
-import { prepareTask, scanRepo, type BenchmarkResult, type BenchmarkTask } from "@tokenpilot/core"
-import { currentProjectRoot, loadConfig } from "@tokenpilot/config"
+import { prepareTask, scanRepo, type BenchmarkResult, type BenchmarkTask } from "@waycode/tokenpilot-core"
+import { currentProjectRoot, loadConfig } from "@waycode/tokenpilot-config"
 import { routeFromPlan, routeReasonFromPlan } from "../reports"
 import { divider, printKV, printSection } from "../ui"
 

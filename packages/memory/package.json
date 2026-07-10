@@ -1,5 +1,5 @@
 {
-  "name": "@tokenpilot/memory",
+  "name": "@waycode/tokenpilot-memory",
   "version": "0.1.0",
   "private": false,
   "license": "MIT",
@@ -15,7 +15,7 @@
     "clean": "rm -rf dist"
   },
   "dependencies": {
-    "@tokenpilot/core": "workspace:*"
+    "@waycode/tokenpilot-core": "workspace:*"
   },
   "devDependencies": {
     "@types/node": "^20.14.0",
